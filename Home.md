@@ -1,1 +1,7 @@
-Welcome to the GRUPO02-2025-PROYINF wiki!
+# Wiki Grupo 02
+
+Los elementos trabajados son los siguientes:
+
+- Objetivos y Criterios de éxitos
+- Actores Relevantes y diagramas de contexto
+- Modelo de dominio
