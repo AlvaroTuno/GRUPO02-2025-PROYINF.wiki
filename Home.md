@@ -2,6 +2,6 @@
 
 Los elementos trabajados son los siguientes:
 
-- Objetivos y Criterios de éxitos
+- [Objetivos y Criterios de éxitos](./Objetivos-y-Criterios-de-éxitos)
 - Actores Relevantes y diagramas de contexto
 - Modelo de dominio
