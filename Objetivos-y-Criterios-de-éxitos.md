@@ -1,4 +1,4 @@
-# Objetivos:
+# Objetivos
 
 ## Objetivo General
 
