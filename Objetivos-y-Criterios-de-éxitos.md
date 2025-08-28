@@ -1,10 +1,10 @@
 # Objetivos:
 
-## Objetivo General :
+## Objetivo General
 
 Una institución financiera necesita diseñar e implementar un nuevo Sistema Digital de Préstamos de Consumos dirigido a personas naturales, el nuevo sistema debe ser escalable y 100% digital, además de mantener la calidad del producto que ya ofrecía antes la institución financiera que es la flexibilidad, accesibilidad y ofrecer una tasa muy baja. 
 
-## Objetivos específicos:
+## Objetivos específicos
 
 - Eliminar todo transmite presencial de un préstamo de consumo y que funcione todo digital.
 - Digitalizar y optimizar los principales procesos críticos de un préstamo de consumo, los cuales son KPI 's (Indicadores Clave de Rendimiento) y SLA's (acuerdo de nivel de servicio).
@@ -13,7 +13,7 @@ Una institución financiera necesita diseñar e implementar un nuevo Sistema Dig
 - Incorporar servicios de terceros para robustecer la operación digital (Transbank, Servipag).
 
 
-# Criterios de éxito:
+# Criterios de éxito
 
 - Mejorar la eficiencia de las operaciones y flujo de proceso, del sistema de préstamos anterior.
 - Reducir el tiempo de aprobación de una semana a menos de 24 horas (esperable que sea en 10 minutos).
