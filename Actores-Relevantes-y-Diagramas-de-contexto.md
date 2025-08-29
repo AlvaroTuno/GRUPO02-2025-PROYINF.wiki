@@ -7,6 +7,6 @@
 * Canales de comunicación: Portal Web, App Móvil.
 
 # Diagrama de contexto
-![alt](url) <img width="1232" height="737" alt="image" src="https://github.com/user-attachments/assets/6a71b9d7-15a5-4da9-97bf-e0d5ac8ce19d" />
+<img width="1232" height="737" alt="image" src="https://github.com/user-attachments/assets/6a71b9d7-15a5-4da9-97bf-e0d5ac8ce19d" />
 
 
