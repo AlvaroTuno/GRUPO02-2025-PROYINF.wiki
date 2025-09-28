@@ -15,7 +15,7 @@ Una institución financiera necesita diseñar e implementar un nuevo Sistema Dig
 
 # Criterios de éxito
 
-- Mejorar la eficiencia de las operaciones y flujo de proceso, del sistema de préstamos anterior.
+- Lograr una digitalización del 100% en las operaciones del servicio financiero (solicitud, aprobación, desembolso y pago) se realicen de manera digital, eliminando toda gestión presencial.  
 - Reducir el tiempo de aprobación de una semana a menos de 24 horas (esperable que sea en 10 minutos).
 - El sistema debe estar disponible 24/7 para todo tipo de operaciones (solicitud, pago de cuotas, etc.).
 - Crecer, aumentar y recuperar la participación en el mercado financiero, esto se  verá reflejado con un mayor número de préstamos en el mercado.
