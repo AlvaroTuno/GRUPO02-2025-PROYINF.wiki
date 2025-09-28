@@ -10,6 +10,7 @@
 * **Servicios de Pago y cobranza (Transbank (Webpay), Khipu)**: Gestión del flujo del dinero de manera segura, con infraestructura fiable, con credibilidad en el mercado y regular frente a la normativa legal.
 
 ## Diagrama de contexto
-<img width="1232" height="737" alt="image" src="https://github.com/user-attachments/assets/6a71b9d7-15a5-4da9-97bf-e0d5ac8ce19d" />
+<img width="671" height="422" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/6eace23f-d5df-43b8-8d8f-f8f6da59e2b1" />
+
 
 
