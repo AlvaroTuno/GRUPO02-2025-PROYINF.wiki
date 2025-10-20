@@ -1,12 +1,11 @@
 * [HU001 - Solicitud de Préstamos ](https://github.com/AlvaroTuno/GRUPO02-2025-PROYINF/issues/1)
 
-<img width="711" height="501" alt="Diagramas HU-Historia de Usuario 1 drawio" src="https://github.com/user-attachments/assets/0f4cb1b5-b050-4139-b6b3-73ded1a29a5e" />
+<img width="714" height="502" alt="ds1" src="https://github.com/user-attachments/assets/873e791d-5583-43cd-89ce-fd60fbb5aa5d" />
 
 * [HU002 - Gestión de Pagos](https://github.com/AlvaroTuno/GRUPO02-2025-PROYINF/issues/4) 
 
-<img width="651" height="481" alt="Diagramas HU-Historia de Usuario 2 drawio" src="https://github.com/user-attachments/assets/095c6b79-6605-43cf-a1ec-4d9f7aa7fa49" />
+<img width="645" height="477" alt="ds2" src="https://github.com/user-attachments/assets/6774a8af-8fd0-438d-86cb-a2b627e441cc" />
 
 * [HU003 - Evaluación de Riesgo](https://github.com/AlvaroTuno/GRUPO02-2025-PROYINF/issues/5)
 
-<img width="891" height="371" alt="image" src="https://github.com/user-attachments/assets/6ad7bf63-f7c5-4f1a-9062-5dfe31bc52b9" />
-
+<img width="911" height="436" alt="ds3" src="https://github.com/user-attachments/assets/8d4b8e46-8c38-4a1a-a258-f9f57ad222e4" />
