@@ -9,3 +9,7 @@
 * [HU003 - Evaluación de Riesgo](https://github.com/AlvaroTuno/GRUPO02-2025-PROYINF/issues/5)
 
 <img width="911" height="436" alt="ds3" src="https://github.com/user-attachments/assets/8d4b8e46-8c38-4a1a-a258-f9f57ad222e4" />
+
+* [HU005] - Login](https://github.com/AlvaroTuno/GRUPO02-2025-PROYINF/issues/6)
+
+<img width="1086" height="671" alt="image" src="https://github.com/user-attachments/assets/968688d7-d97c-4c07-89f9-0c15be484f19" />
