@@ -1,6 +1,6 @@
 # API Transbank
 * https://webpay3gint.transbank.cl/rswebpaytransaction/api/webpay/v1.2/transactions (transaccion)
-**Metodo POST para crear la transaccion.
+ *Metodo POST para crear la transaccion.
 **Recibe los siguientes parametros: buy_order, session_id, amount, return_url.
 **Devuelve un token y la url del formulario de pago.
 **Ejemplo:
