@@ -4,7 +4,7 @@
 |  Matriz de <br>trazabilidad | H001 | H002 | H003 | H004 | H006 | H007 | H008 | H009 | H010 |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
 | **Autenticación y veri-<br>ficación de identidad** |  |  |  |  |  |  |  | X |  |
-| **Simulación y pre-<br>aprobación** |  |  |  | X |  |  |  |  |  |
+| **Simulación y pre-<br>aprobación** |  |  | X | X |  |  |  |  |  |
 | **Solicitud de <br>préstamo** | X |  |  |  |  |  | X |  | X |
 | **Gestión de pagos<br> y cuotas** |  | X |  |  |  |  |  |  |  |
 | **Soporte** |  |  |  |  | X |  |  |  |  |
