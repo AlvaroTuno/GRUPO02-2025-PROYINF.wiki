@@ -1,7 +1,7 @@
 - Los aspectos que lograron ser trabajados (los cuales deben ser coherentes con las HU documentadas).
 - Identificar las principales funcionalidades y la o las historias de usuario con las que se asocian (matriz de trazabilidad)
 
-|  Matriz de trazabilidad | H001 | H002 | H003 | H004 | H005 | H006 | H007 | H008 | H009 | H010 |
+|  Matriz de <br>trazabilidad | H001 | H002 | H003 | H004 | H005 | H006 | H007 | H008 | H009 | H010 |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
 | **Autenticación y verificación de identidad** | Dato 1 | Dato 2 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 | Dato 10 |
 | **Simulación y pre-aprobación** | Dato 3  | Dato 4  | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 | Dato 10 |
