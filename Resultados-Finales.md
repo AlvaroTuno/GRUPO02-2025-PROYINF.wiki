@@ -5,8 +5,8 @@
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
 | **Autenticación y verificación de identidad** | Dato 1 | Dato 2 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 | Dato 10 |
 | **Simulación y pre-aprobación** | Dato 3  | Dato 4  | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 | Dato 10 |
-| **Solicitud de préstamo** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 | Dato 10 |
-| **Gestión de pagos y cuotas** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 | Dato 10 |
+| **Solicitud de <br>préstamo** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 | Dato 10 |
+| **Gestión de pagos<br> y cuotas** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 | Dato 10 |
 | **Soporte** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 | Dato 10 |
 
 - Indicar si lograron cumplir con los objetivos que como grupo se plantearon. Como grupo deben ser capaces de responder la pregunta: ¿Fue un éxito el proyecto?.
