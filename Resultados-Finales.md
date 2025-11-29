@@ -3,8 +3,8 @@
 
 |  Matriz de <br>trazabilidad | H001 | H002 | H003 | H004 | H006 | H007 | H008 | H009 | H010 |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
-| **Autenticación y verificación de identidad** | Dato 1 | Dato 2 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
-| **Simulación y pre-aprobación** | Dato 3  | Dato 4  | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
+| **Autenticación y veri-<br>ficación de identidad** | Dato 1 | Dato 2 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
+| **Simulación y pre-<br>aprobación** | Dato 3  | Dato 4  | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
 | **Solicitud de <br>préstamo** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
 | **Gestión de pagos<br> y cuotas** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
 | **Soporte** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
