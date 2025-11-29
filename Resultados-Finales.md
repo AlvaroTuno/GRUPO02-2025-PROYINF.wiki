@@ -3,11 +3,12 @@
 
 |  Matriz de <br>trazabilidad | H001 | H002 | H003 | H004 | H006 | H007 | H008 | H009 | H010 |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
-| **Autenticación y veri-<br>ficación de identidad** | Dato 1 | Dato 2 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
-| **Simulación y pre-<br>aprobación** | Dato 3  | Dato 4  | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
-| **Solicitud de <br>préstamo** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
-| **Gestión de pagos<br> y cuotas** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
-| **Soporte** | Dato 5 | Dato 6 | Dato 3 | Dato 4 | Dato 5 | Dato 6 | Dato 7 | Dato 8 | Dato 9 |
+| **Autenticación y veri-<br>ficación de identidad** |  |  |  |  |  |  |  | X |  |
+| **Simulación y pre-<br>aprobación** |  |  |  | X |  |  |  |  |  |
+| **Solicitud de <br>préstamo** | X |  |  |  |  |  | X |  | X |
+| **Gestión de pagos<br> y cuotas** |  | X |  |  |  |  |  |  |  |
+| **Soporte** |  |  |  |  | X |  |  |  |  |
+| **Evaluación** |  |  | X |  |  | X |  |  |  |
 
 - Indicar si lograron cumplir con los objetivos que como grupo se plantearon. Como grupo deben ser capaces de responder la pregunta: ¿Fue un éxito el proyecto?.
 - Dependiendo de la apreciación que tengan como grupo respecto al punto anterior, indiquen los principales puntos que influyeron en el resultado del proyecto.
