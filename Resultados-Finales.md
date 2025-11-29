@@ -3,9 +3,9 @@
 
 |  Matriz de trazabilidad | Columna 2 | Columna 3 |
 |-----------|-----------|-----------|
-| Fila 1    | Dato 1    | Dato 2    |
-| Fila 2    | Dato 3    | Dato 4    |
-| Fila 3    | Dato 5    | Dato 6    |
+| **Fila 1**    | Dato 1    | Dato 2    |
+| **Fila 2**    | Dato 3    | Dato 4    |
+| **Fila 3**    | Dato 5    | Dato 6    |
 
 
 - Indicar si lograron cumplir con los objetivos que como grupo se plantearon. Como grupo deben ser capaces de responder la pregunta: ¿Fue un éxito el proyecto?.
