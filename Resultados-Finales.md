@@ -1,7 +1,7 @@
 - Los aspectos que lograron ser trabajados (los cuales deben ser coherentes con las HU documentadas).
 - Identificar las principales funcionalidades y la o las historias de usuario con las que se asocian (matriz de trazabilidad)
 
-| Columna 1 | Columna 2 | Columna 3 |
+|           | Columna 2 | Columna 3 |
 |-----------|-----------|-----------|
 | Fila 1    | Dato 1    | Dato 2    |
 | Fila 2    | Dato 3    | Dato 4    |
